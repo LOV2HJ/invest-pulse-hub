@@ -122,6 +122,9 @@ html[data-theme="light"] .icon-sun{display:none} html[data-theme="light"] .icon-
 
 /* ---------- hero ---------- */
 .hero{padding:34px 0 8px}
+.hero.compact{padding:20px 0 4px}
+.hero.compact h1{font-size:22px}
+.hero.compact p,.hero.compact .hero-badges,.hero.compact .strip{display:none}
 .hero h1{font-size:clamp(24px,3.4vw,38px); line-height:1.22; letter-spacing:-.03em; margin:0 0 10px; font-weight:800}
 .hero h1 em{font-style:normal; color:var(--accent)}
 .hero p{margin:0; color:var(--muted); max-width:66ch; font-size:15px}
@@ -231,6 +234,7 @@ th[aria-sort="descending"] .sort-btn .arrow, th[aria-sort="ascending"] .sort-btn
 .idx .sp{position:absolute; inset:auto 0 0 0; height:52px; opacity:.8; pointer-events:none}
 .idx .asof{font-size:10.5px; color:var(--faint); margin-top:8px}
 .grid2{display:grid; grid-template-columns:1.6fr 1fr; gap:14px; margin-top:16px}
+.scroll-hint{display:none; font-size:11.5px; color:var(--faint); margin:0 2px 8px; text-align:right}
 .card{background:var(--panel); border:1px solid var(--line); border-radius:var(--radius); padding:18px}
 .card h3{margin:0 0 4px; font-size:15px}
 .card p.lead{margin:0 0 14px; color:var(--muted); font-size:12.5px}
@@ -271,7 +275,10 @@ footer a:hover{color:var(--accent)}
   .stamp{font-size:11px; padding:5px 8px}
   .stamp .txt-full{display:none}
   .hero{padding:22px 0 4px} .hero p{font-size:13.5px}
+  .hero.compact{display:none}
   .strip{grid-template-columns:repeat(2,1fr); gap:8px; margin-top:16px}
+  .strip .mini svg{width:56px;height:22px;opacity:.5}
+  .scroll-hint{display:block}
   .tabs{top:58px}
   .row{grid-template-columns:1fr; gap:8px; padding:12px 13px}
   .date-cell{display:flex; align-items:center; gap:8px; border-right:0; padding-right:0; text-align:left}
@@ -397,6 +404,7 @@ footer a:hover{color:var(--accent)}
       <span class="count" id="etf-count"></span>
     </div>
 
+    <p class="scroll-hint">← 옆으로 밀면 전체 항목을 볼 수 있어요</p>
     <div class="table-wrap">
       <table id="etf-table">
         <caption class="sr-only">고배당 및 커버드콜 ETF의 분배율·총보수·배당주기 비교표</caption>
@@ -633,8 +641,11 @@ const TODAY = todayKST();
 async function load() {
   const banner = $("#banner"), bannerText = $("#banner-text");
   let payload = null, source = "live";
+  const isFile = location.protocol === "file:";
 
   try {
+    // 파일을 직접 열었을 때는 fetch 자체가 CORS 로 막히므로 시도하지 않는다(콘솔 오류 방지)
+    if (isFile) throw new Error("file-protocol");
     const res = await fetch(CONFIG.dataUrl + "?v=" + Math.floor(Date.now() / 60000), { cache: "no-cache" });
     if (!res.ok) throw new Error("HTTP " + res.status);
     payload = await res.json();
@@ -642,7 +653,7 @@ async function load() {
   } catch (err) {
     // file:// 로 열었거나 네트워크가 없을 때 → 내장 스냅샷
     try {
-      const raw = $("#fallback-data").textContent.trim();
+      const raw = ($("#fallback-data").textContent || "").replace(/<!--[\s\S]*?-->/g, "").trim();
       if (raw && raw !== "{}") payload = JSON.parse(raw);
     } catch (e) { payload = null; }
     if (payload) {
@@ -934,8 +945,7 @@ function renderETF() {
     return `<tr>
       <td>
         <div class="etf-name"><a href="${link}" target="_blank" rel="noopener nofollow">${esc(it.name)}</a>
-          <span class="code">${esc(it.code)}</span>
-          ${it.market === "KR" ? `<span class="tag-mini">국내</span>` : `<span class="tag-mini">미국</span>`}
+          <span class="code">${esc(it.code)} · ${it.market === "KR" ? "국내" : "미국"}</span>
         </div>
         <div class="etf-sub">${esc(sub)} ${chg}</div>
       </td>
@@ -1088,6 +1098,12 @@ function selectTab(name, push) {
     t.tabIndex = on ? 0 : -1;
   });
   $$(".panel").forEach(p => p.classList.toggle("active", p.id === "panel-" + name));
+  const hero = $(".hero");
+  if (hero) hero.classList.toggle("compact", name !== "ipo");
+  const activeTab = $$(".tab").find(t => t.dataset.tab === name);
+  if (activeTab && activeTab.scrollIntoView) {
+    try { activeTab.scrollIntoView({ block: "nearest", inline: "center" }); } catch (e) { /* noop */ }
+  }
   if (push) history.replaceState(null, "", "#" + name);
 }
 function initTabs() {

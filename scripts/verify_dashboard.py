@@ -141,7 +141,11 @@ def main(argv=None) -> int:
 
             stamp = page.inner_text("#stamp-text")
             check("데이터 로드(기준시각 표시)", "기준" in stamp, stamp)
-            check("오프라인 배너 미노출", not page.locator("#banner").evaluate("el => el.classList.contains('show')"))
+            banner_on = page.locator("#banner").evaluate("el => el.classList.contains('show')")
+            if args.static:
+                check("file:// 스냅샷 폴백 동작", banner_on)
+            else:
+                check("오프라인 배너 미노출", not banner_on)
 
             ipo_rows = page.locator("#ipo-list .row").count()
             check("공모주 목록 렌더", ipo_rows > 3, f"{ipo_rows}건")
