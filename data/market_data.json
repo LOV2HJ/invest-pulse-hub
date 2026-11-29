@@ -1,7 +1,7 @@
 {
  "schema_version": "1.0.0",
- "generated_at": "2026-11-30T00:01:19+09:00",
- "generated_at_utc": "2026-11-29T15:01:19+00:00",
+ "generated_at": "2026-11-30T00:31:55+09:00",
+ "generated_at_utc": "2026-11-29T15:31:55+00:00",
  "generator": "invest-pulse-hub/scripts/fetch_market_data.py",
  "source_status": {
   "market_summary": {
