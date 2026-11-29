@@ -1,0 +1,2 @@
+# Google AdSense 승인 후 아래 한 줄의 주석을 풀고 pub-0000000000000000 을 실제 게시자 ID로 바꾸세요.
+# google.com, pub-0000000000000000, DIRECT, f08c47fec0942fa0

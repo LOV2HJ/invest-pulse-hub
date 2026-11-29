@@ -1,0 +1,7 @@
+# Invest Pulse Hub — https://lov2hj.github.io/invest-pulse-hub/
+User-agent: *
+Allow: /
+Disallow: /data/
+
+# 검색엔진별 사이트맵
+Sitemap: https://lov2hj.github.io/invest-pulse-hub/sitemap.xml
