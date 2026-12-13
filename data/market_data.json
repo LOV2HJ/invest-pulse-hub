@@ -1,7 +1,7 @@
 {
  "schema_version": "1.0.0",
- "generated_at": "2026-12-13T16:06:49+09:00",
- "generated_at_utc": "2026-12-13T07:06:49+00:00",
+ "generated_at": "2026-12-14T08:02:56+09:00",
+ "generated_at_utc": "2026-12-13T23:02:56+00:00",
  "generator": "invest-pulse-hub/scripts/fetch_market_data.py",
  "source_status": {
   "market_summary": {
@@ -13,7 +13,7 @@
   "ipo_calendar": {
    "status": "ok",
    "count": 30,
-   "active": 15,
+   "active": 14,
    "sources": {
     "subscription": {
      "status": "ok",
@@ -62,11 +62,11 @@
    "label": "코스피",
    "group": "국내",
    "value": 5064.32,
-   "change": -286.77,
-   "change_pct": -5.36,
-   "direction": "down",
-   "as_of": "2026-12-11T20:15:00+09:00",
-   "market_status": "CLOSE",
+   "change": 0.0,
+   "change_pct": 0.0,
+   "direction": "flat",
+   "as_of": "2026-12-14T08:02:54+09:00",
+   "market_status": "PREOPEN",
    "unit": "pt",
    "source": "네이버금융",
    "spark": [
@@ -108,11 +108,11 @@
    "label": "코스닥",
    "group": "국내",
    "value": 707.88,
-   "change": -25.9,
-   "change_pct": -3.53,
-   "direction": "down",
-   "as_of": "2026-12-11T20:15:00+09:00",
-   "market_status": "CLOSE",
+   "change": 0.0,
+   "change_pct": 0.0,
+   "direction": "flat",
+   "as_of": "2026-12-14T08:02:55+09:00",
+   "market_status": "PREOPEN",
    "unit": "pt",
    "source": "네이버금융",
    "spark": [
@@ -154,11 +154,11 @@
    "label": "코스피200",
    "group": "국내",
    "value": 776.22,
-   "change": -47.68,
-   "change_pct": -5.79,
-   "direction": "down",
-   "as_of": "2026-12-11T20:15:00+09:00",
-   "market_status": "CLOSE",
+   "change": 0.0,
+   "change_pct": 0.0,
+   "direction": "flat",
+   "as_of": "2026-12-14T08:02:55+09:00",
+   "market_status": "PREOPEN",
    "unit": "pt",
    "source": "네이버금융",
    "spark": [
@@ -340,11 +340,11 @@
    "name": "USD/KRW",
    "label": "원/달러 환율",
    "group": "해외",
-   "value": 1323.7,
-   "change": -2.21,
-   "change_pct": -0.17,
+   "value": 1324.97,
+   "change": -0.94,
+   "change_pct": -0.07,
    "direction": "down",
-   "as_of": "2026-12-13T12:30:35+09:00",
+   "as_of": "2026-12-14T08:02:53+09:00",
    "market_status": null,
    "unit": "KRW",
    "kind": "fx",
@@ -379,7 +379,7 @@
     1317.26,
     1317.1,
     1325.91,
-    1323.7
+    1324.97
    ]
   },
   {
@@ -979,7 +979,7 @@
    "offer_price": 2000,
    "return_vs_offer_pct": null,
    "first_day_close": null,
-   "status": "closed",
+   "status": "listed",
    "sort_date": "2026-12-02"
   },
   {
@@ -1076,7 +1076,7 @@
    "offer_price": 11500,
    "return_vs_offer_pct": null,
    "first_day_close": null,
-   "status": "upcoming",
+   "status": "open",
    "sort_date": "2026-12-14"
   },
   {
@@ -1100,7 +1100,7 @@
    "current_price": null,
    "first_day_close": null,
    "return_vs_offer_pct": null,
-   "status": "upcoming",
+   "status": "open",
    "sort_date": "2026-12-14"
   },
   {
@@ -1425,11 +1425,11 @@
    "market": "KR",
    "category": "고배당",
    "currency": "KRW",
-   "price": 11295,
-   "change_pct": -3.34,
+   "price": 11235,
+   "change_pct": 0.0,
    "nav": 11275.0,
    "return_3m_pct": -12.7679,
-   "yield_ttm_pct": 5.84,
+   "yield_ttm_pct": 5.87,
    "dist_ttm": 660.0,
    "dist_count_1y": 11,
    "dist_frequency": "월배당",
@@ -1438,7 +1438,7 @@
    "last_dist_yield_pct": 0.53,
    "fee_pct": 0.15,
    "fee_source": "운용사 공시(2026-11 확인)",
-   "aum_eok_krw": 4930,
+   "aum_eok_krw": 4904,
    "spark": [
     11810.0,
     11720.0,
@@ -1480,11 +1480,11 @@
    "market": "KR",
    "category": "배당성장",
    "currency": "KRW",
-   "price": 13965,
-   "change_pct": -3.05,
+   "price": 13900,
+   "change_pct": 0.0,
    "nav": 14013.0,
    "return_3m_pct": -10.0694,
-   "yield_ttm_pct": 4.66,
+   "yield_ttm_pct": 4.68,
    "dist_ttm": 651.0,
    "dist_count_1y": 11,
    "dist_frequency": "월배당",
@@ -1493,7 +1493,7 @@
    "last_dist_yield_pct": 0.47,
    "fee_pct": 0.25,
    "fee_source": "운용사 공시(2026-11 확인)",
-   "aum_eok_krw": 3065,
+   "aum_eok_krw": 3051,
    "spark": [
     14240.0,
     14120.0,
