@@ -1,7 +1,7 @@
 {
  "schema_version": "1.0.0",
- "generated_at": "2026-12-19T16:06:48+09:00",
- "generated_at_utc": "2026-12-19T07:06:48+00:00",
+ "generated_at": "2026-12-20T08:09:02+09:00",
+ "generated_at_utc": "2026-12-19T23:09:02+00:00",
  "generator": "invest-pulse-hub/scripts/fetch_market_data.py",
  "source_status": {
   "market_summary": {
@@ -344,7 +344,7 @@
    "change": 8.2,
    "change_pct": 0.61,
    "direction": "up",
-   "as_of": "2026-12-19T12:30:55+09:00",
+   "as_of": "2026-12-19T12:30:51+09:00",
    "market_status": null,
    "unit": "KRW",
    "kind": "fx",
@@ -1980,10 +1980,10 @@
    "change_pct": 1.276,
    "nav": null,
    "return_3m_pct": null,
-   "yield_ttm_pct": 2.33,
-   "dist_ttm": 3.676,
-   "dist_count_1y": 4,
-   "dist_frequency": "분기배당",
+   "yield_ttm_pct": 1.73,
+   "dist_ttm": 2.729,
+   "dist_count_1y": 3,
+   "dist_frequency": "연 3회",
    "last_dist_date": "2026-09-18",
    "last_dist_amount": 0.887,
    "last_dist_yield_pct": 0.56,
