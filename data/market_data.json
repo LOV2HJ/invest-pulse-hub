@@ -1,7 +1,7 @@
 {
  "schema_version": "1.0.0",
- "generated_at": "2026-12-24T16:09:38+09:00",
- "generated_at_utc": "2026-12-24T07:09:38+00:00",
+ "generated_at": "2026-12-25T08:05:52+09:00",
+ "generated_at_utc": "2026-12-24T23:05:52+00:00",
  "generator": "invest-pulse-hub/scripts/fetch_market_data.py",
  "source_status": {
   "market_summary": {
@@ -65,7 +65,7 @@
    "change": 22.99,
    "change_pct": 0.44,
    "direction": "up",
-   "as_of": "2026-12-24T16:09:00+09:00",
+   "as_of": "2026-12-24T20:15:00+09:00",
    "market_status": "CLOSE",
    "unit": "pt",
    "source": "네이버금융",
@@ -111,7 +111,7 @@
    "change": -3.3,
    "change_pct": -0.45,
    "direction": "down",
-   "as_of": "2026-12-24T16:09:00+09:00",
+   "as_of": "2026-12-24T20:15:00+09:00",
    "market_status": "CLOSE",
    "unit": "pt",
    "source": "네이버금융",
@@ -157,7 +157,7 @@
    "change": 5.05,
    "change_pct": 0.63,
    "direction": "up",
-   "as_of": "2026-12-24T16:09:00+09:00",
+   "as_of": "2026-12-24T20:15:00+09:00",
    "market_status": "CLOSE",
    "unit": "pt",
    "source": "네이버금융",
@@ -199,17 +199,16 @@
    "name": "S&P 500",
    "label": "S&P 500",
    "group": "해외",
-   "value": 7378.44,
-   "change": 60.3702,
-   "change_pct": 0.82,
+   "value": 7430.93,
+   "change": 52.4901,
+   "change_pct": 0.71,
    "direction": "up",
-   "as_of": "2026-12-24T06:31:24+09:00",
+   "as_of": "2026-12-25T03:41:06+09:00",
    "market_status": null,
    "unit": "USD",
    "kind": "index",
    "source": "Yahoo Finance",
    "spark": [
-    7619.3799,
     7592.3999,
     7561.6699,
     7416.5898,
@@ -238,7 +237,8 @@
     7301.3301,
     7349.1602,
     7318.0698,
-    7378.4399
+    7378.4399,
+    7430.9302
    ]
   },
   {
@@ -246,17 +246,16 @@
    "name": "NASDAQ Composite",
    "label": "나스닥 종합",
    "group": "해외",
-   "value": 25028.963,
-   "change": 282.9825,
-   "change_pct": 1.14,
+   "value": 25187.15,
+   "change": 158.1891,
+   "change_pct": 0.63,
    "direction": "up",
-   "as_of": "2026-12-24T07:15:59+09:00",
+   "as_of": "2026-12-25T04:15:59+09:00",
    "market_status": null,
    "unit": "USD",
    "kind": "index",
    "source": "Yahoo Finance",
    "spark": [
-    25466.1895,
     25366.0898,
     25136.2695,
     24509.7598,
@@ -285,7 +284,8 @@
     24888.1797,
     25017.2793,
     24745.9805,
-    25028.9609
+    25028.9609,
+    25187.1504
    ]
   },
   {
@@ -293,17 +293,16 @@
    "name": "Dow Jones Industrial Average",
    "label": "다우존스",
    "group": "해외",
-   "value": 50106.46,
-   "change": 325.2295,
-   "change_pct": 0.65,
+   "value": 50539.15,
+   "change": 432.6891,
+   "change_pct": 0.86,
    "direction": "up",
-   "as_of": "2026-12-24T06:35:03+09:00",
+   "as_of": "2026-12-25T03:50:51+09:00",
    "market_status": null,
    "unit": "USD",
    "kind": "index",
    "source": "Yahoo Finance",
    "spark": [
-    52486.4883,
     52297.0898,
     52347.5508,
     51608.1719,
@@ -332,7 +331,8 @@
     49574.6289,
     49799.8281,
     49781.2305,
-    50106.4609
+    50106.4609,
+    50539.1484
    ]
   },
   {
@@ -340,11 +340,11 @@
    "name": "USD/KRW",
    "label": "원/달러 환율",
    "group": "해외",
-   "value": 1335.88,
-   "change": -0.45,
-   "change_pct": -0.03,
+   "value": 1332.97,
+   "change": -3.36,
+   "change_pct": -0.25,
    "direction": "down",
-   "as_of": "2026-12-24T16:09:35+09:00",
+   "as_of": "2026-12-25T08:03:51+09:00",
    "market_status": null,
    "unit": "KRW",
    "kind": "fx",
@@ -379,7 +379,7 @@
     1342.4,
     1331.51,
     1336.33,
-    1335.88
+    1332.97
    ]
   },
   {
@@ -388,16 +388,15 @@
    "label": "미 10년물 금리",
    "group": "해외",
    "value": 5.028,
-   "change": 0.017,
-   "change_pct": 0.34,
-   "direction": "up",
-   "as_of": "2026-12-24T04:59:56+09:00",
+   "change": 0.0,
+   "change_pct": 0.0,
+   "direction": "flat",
+   "as_of": "2026-12-25T04:59:54+09:00",
    "market_status": null,
    "unit": "%",
    "kind": "rate",
    "source": "Yahoo Finance",
    "spark": [
-    4.998,
     5.103,
     5.154,
     5.121,
@@ -426,6 +425,7 @@
     4.979,
     5.01,
     5.011,
+    5.028,
     5.028
    ]
   },
@@ -434,11 +434,11 @@
    "name": "Crude Oil Feb 27",
    "label": "WTI 유가",
    "group": "해외",
-   "value": 80.78,
-   "change": -0.51,
-   "change_pct": -0.63,
+   "value": 80.93,
+   "change": -0.36,
+   "change_pct": -0.44,
    "direction": "down",
-   "as_of": "2026-12-24T15:59:30+09:00",
+   "as_of": "2026-12-25T03:44:59+09:00",
    "market_status": null,
    "unit": "USD",
    "kind": "commodity",
@@ -473,7 +473,7 @@
     81.94,
     84.34,
     81.29,
-    80.78
+    80.93
    ]
   },
   {
@@ -481,11 +481,11 @@
    "name": "Gold Feb 27",
    "label": "금",
    "group": "해외",
-   "value": 3668.7,
-   "change": 50.0999,
-   "change_pct": 1.38,
+   "value": 3646.7,
+   "change": 28.0999,
+   "change_pct": 0.78,
    "direction": "up",
-   "as_of": "2026-12-24T15:59:34+09:00",
+   "as_of": "2026-12-25T03:44:57+09:00",
    "market_status": null,
    "unit": "USD",
    "kind": "commodity",
@@ -520,7 +520,7 @@
     3635.8999,
     3607.3,
     3618.6001,
-    3668.7
+    3646.7
    ]
   }
  ],
@@ -1027,7 +1027,7 @@
    "current_price": 22850,
    "offer_price": 8000,
    "return_vs_offer_pct": 185.63,
-   "first_day_close": null,
+   "first_day_close": 22850,
    "status": "listed",
    "sort_date": "2026-12-14"
   },
@@ -1921,22 +1921,21 @@
    "market": "US",
    "category": "미국 고배당 · Large Value",
    "currency": "USD",
-   "price": 34.51,
-   "change_pct": 0.495,
+   "price": 34.82,
+   "change_pct": 0.898,
    "nav": null,
    "return_3m_pct": null,
-   "yield_ttm_pct": 3.06,
+   "yield_ttm_pct": 3.04,
    "dist_ttm": 1.057,
    "dist_count_1y": 4,
    "dist_frequency": "분기배당",
    "last_dist_date": "2026-12-09",
    "last_dist_amount": 0.28,
-   "last_dist_yield_pct": 0.81,
+   "last_dist_yield_pct": 0.8,
    "fee_pct": 0.06,
    "fee_source": "Yahoo Finance fundamentals",
    "aum_eok_krw": null,
    "spark": [
-    36.02,
     35.93,
     36.12,
     35.86,
@@ -1965,7 +1964,8 @@
     34.19,
     34.19,
     34.34,
-    34.51
+    34.51,
+    34.82
    ],
    "source": "Yahoo Finance"
   },
@@ -1976,11 +1976,11 @@
    "market": "US",
    "category": "미국 고배당 · Large Value",
    "currency": "USD",
-   "price": 159.98,
-   "change_pct": 0.807,
+   "price": 161.22,
+   "change_pct": 0.775,
    "nav": null,
    "return_3m_pct": null,
-   "yield_ttm_pct": 1.71,
+   "yield_ttm_pct": 1.69,
    "dist_ttm": 2.729,
    "dist_count_1y": 3,
    "dist_frequency": "연 3회",
@@ -1991,7 +1991,6 @@
    "fee_source": "Yahoo Finance fundamentals",
    "aum_eok_krw": null,
    "spark": [
-    164.99,
     165.11,
     164.92,
     162.96,
@@ -2020,7 +2019,8 @@
     157.88,
     158.55,
     158.7,
-    159.98
+    159.98,
+    161.22
    ],
    "source": "Yahoo Finance"
   },
@@ -2031,11 +2031,11 @@
    "market": "US",
    "category": "미국 고배당 · Large Value",
    "currency": "USD",
-   "price": 30.11,
-   "change_pct": 0.467,
+   "price": 30.38,
+   "change_pct": 0.897,
    "nav": null,
    "return_3m_pct": null,
-   "yield_ttm_pct": 3.03,
+   "yield_ttm_pct": 3.0,
    "dist_ttm": 0.9116,
    "dist_count_1y": 8,
    "dist_frequency": "연 8회",
@@ -2046,7 +2046,6 @@
    "fee_source": "Yahoo Finance fundamentals",
    "aum_eok_krw": null,
    "spark": [
-    30.74,
     30.75,
     30.98,
     30.9,
@@ -2075,7 +2074,8 @@
     29.6,
     29.71,
     29.97,
-    30.11
+    30.11,
+    30.38
    ],
    "source": "Yahoo Finance"
   },
@@ -2086,22 +2086,21 @@
    "market": "US",
    "category": "미국 고배당 · Mid-Cap Value",
    "currency": "USD",
-   "price": 47.3,
-   "change_pct": 0.531,
+   "price": 47.87,
+   "change_pct": 1.205,
    "nav": null,
    "return_3m_pct": null,
-   "yield_ttm_pct": 4.58,
+   "yield_ttm_pct": 4.52,
    "dist_ttm": 2.166,
    "dist_count_1y": 4,
    "dist_frequency": "분기배당",
    "last_dist_date": "2026-12-21",
    "last_dist_amount": 0.655,
-   "last_dist_yield_pct": 1.38,
+   "last_dist_yield_pct": 1.37,
    "fee_pct": 0.07,
    "fee_source": "Yahoo Finance fundamentals",
    "aum_eok_krw": null,
    "spark": [
-    50.06,
     49.63,
     50.0,
     49.82,
@@ -2130,7 +2129,8 @@
     47.4,
     46.69,
     47.05,
-    47.3
+    47.3,
+    47.87
    ],
    "source": "Yahoo Finance"
   },
@@ -2141,11 +2141,11 @@
    "market": "US",
    "category": "배당성장 · Large Value",
    "currency": "USD",
-   "price": 78.8,
-   "change_pct": 0.677,
+   "price": 79.43,
+   "change_pct": 0.799,
    "nav": null,
    "return_3m_pct": null,
-   "yield_ttm_pct": 2.0,
+   "yield_ttm_pct": 1.98,
    "dist_ttm": 1.576,
    "dist_count_1y": 4,
    "dist_frequency": "분기배당",
@@ -2156,7 +2156,6 @@
    "fee_source": "Yahoo Finance fundamentals",
    "aum_eok_krw": null,
    "spark": [
-    81.99,
     81.85,
     82.05,
     81.38,
@@ -2185,7 +2184,8 @@
     77.89,
     78.13,
     78.27,
-    78.8
+    78.8,
+    79.43
    ],
    "source": "Yahoo Finance"
   },
@@ -2196,22 +2196,21 @@
    "market": "US",
    "category": "배당귀족 · Large Value",
    "currency": "USD",
-   "price": 58.33,
-   "change_pct": 0.5509,
+   "price": 58.83,
+   "change_pct": 0.857,
    "nav": null,
    "return_3m_pct": null,
-   "yield_ttm_pct": 2.75,
-   "dist_ttm": 1.6035,
-   "dist_count_1y": 5,
-   "dist_frequency": "격월/연 6회",
+   "yield_ttm_pct": 2.16,
+   "dist_ttm": 1.273,
+   "dist_count_1y": 4,
+   "dist_frequency": "분기배당",
    "last_dist_date": "2026-12-23",
    "last_dist_amount": 0.43,
-   "last_dist_yield_pct": 0.74,
+   "last_dist_yield_pct": 0.73,
    "fee_pct": 0.35,
    "fee_source": "Yahoo Finance fundamentals",
    "aum_eok_krw": null,
    "spark": [
-    60.8,
     60.56,
     60.9,
     60.84,
@@ -2240,7 +2239,8 @@
     58.29,
     58.19,
     58.44,
-    58.33
+    58.33,
+    58.83
    ],
    "source": "Yahoo Finance"
   },
@@ -2251,11 +2251,11 @@
    "market": "US",
    "category": "커버드콜 · Derivative Income",
    "currency": "USD",
-   "price": 56.77,
-   "change_pct": 0.603,
+   "price": 57.06,
+   "change_pct": 0.511,
    "nav": null,
    "return_3m_pct": null,
-   "yield_ttm_pct": 8.11,
+   "yield_ttm_pct": 8.07,
    "dist_ttm": 4.602,
    "dist_count_1y": 12,
    "dist_frequency": "월배당",
@@ -2266,7 +2266,6 @@
    "fee_source": "Yahoo Finance fundamentals",
    "aum_eok_krw": null,
    "spark": [
-    58.21,
     58.04,
     57.96,
     57.19,
@@ -2295,7 +2294,8 @@
     56.24,
     56.41,
     56.43,
-    56.77
+    56.77,
+    57.06
    ],
    "source": "Yahoo Finance"
   },
@@ -2306,22 +2306,21 @@
    "market": "US",
    "category": "커버드콜 · Derivative Income",
    "currency": "USD",
-   "price": 55.4,
-   "change_pct": 0.874,
+   "price": 55.57,
+   "change_pct": 0.307,
    "nav": null,
    "return_3m_pct": null,
-   "yield_ttm_pct": 12.7,
+   "yield_ttm_pct": 12.66,
    "dist_ttm": 7.037,
    "dist_count_1y": 12,
    "dist_frequency": "월배당",
    "last_dist_date": "2026-12-01",
    "last_dist_amount": 0.64,
-   "last_dist_yield_pct": 1.16,
+   "last_dist_yield_pct": 1.15,
    "fee_pct": 0.35,
    "fee_source": "Yahoo Finance fundamentals",
    "aum_eok_krw": null,
    "spark": [
-    56.93,
     56.78,
     56.19,
     54.86,
@@ -2350,7 +2349,8 @@
     55.09,
     55.3,
     54.92,
-    55.4
+    55.4,
+    55.57
    ],
    "source": "Yahoo Finance"
   },
@@ -2361,11 +2361,11 @@
    "market": "US",
    "category": "커버드콜 · Derivative Income",
    "currency": "USD",
-   "price": 17.02,
-   "change_pct": 0.77,
+   "price": 17.08,
+   "change_pct": 0.353,
    "nav": null,
    "return_3m_pct": null,
-   "yield_ttm_pct": 12.47,
+   "yield_ttm_pct": 12.42,
    "dist_ttm": 2.122,
    "dist_count_1y": 12,
    "dist_frequency": "월배당",
@@ -2376,7 +2376,6 @@
    "fee_source": "Yahoo Finance fundamentals",
    "aum_eok_krw": null,
    "spark": [
-    17.98,
     17.92,
     17.72,
     17.25,
@@ -2405,7 +2404,8 @@
     17.12,
     17.0,
     16.89,
-    17.02
+    17.02,
+    17.08
    ],
    "source": "Yahoo Finance"
   },
@@ -2416,11 +2416,11 @@
    "market": "US",
    "category": "커버드콜 · Derivative Income",
    "currency": "USD",
-   "price": 45.1,
-   "change_pct": 0.535,
+   "price": 45.5,
+   "change_pct": 0.887,
    "nav": null,
    "return_3m_pct": null,
-   "yield_ttm_pct": 6.64,
+   "yield_ttm_pct": 6.58,
    "dist_ttm": 2.993,
    "dist_count_1y": 12,
    "dist_frequency": "월배당",
@@ -2431,7 +2431,6 @@
    "fee_source": "Yahoo Finance fundamentals",
    "aum_eok_krw": null,
    "spark": [
-    47.49,
     47.31,
     47.42,
     46.76,
@@ -2460,7 +2459,8 @@
     44.54,
     44.78,
     44.86,
-    45.1
+    45.1,
+    45.5
    ],
    "source": "Yahoo Finance"
   }
