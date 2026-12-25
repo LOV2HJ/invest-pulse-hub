@@ -789,7 +789,8 @@ def _parse_dart_rows(html: str) -> List[Dict[str, Any]]:
     return rows
 
 
-def fetch_disclosures() -> Dict[str, Any]:
+def fetch_disclosures_legacy() -> Dict[str, Any]:
+    """(원본 유지) DART 포털 직접 수집 — 해외 egress 에서 전멸하는 경로."""
     now = datetime.now(KST)
     seen: Dict[str, Dict[str, Any]] = {}
     pages_ok = 0
@@ -842,6 +843,41 @@ def fetch_disclosures() -> Dict[str, Any]:
             "source": "금융감독원 DART 최근공시(dsac001)",
         },
     }
+
+
+def fetch_disclosures() -> Dict[str, Any]:
+    """12회차 교체판: 백엔드 체인(direct→opendart→gtproxy) + 서킷 브레이커.
+
+    반환 스키마는 legacy 와 동일하며 status 에 backend/backend_trace/elapsed_s 가 추가된다.
+    모든 백엔드가 실패하면 items=[] 를 돌려주고, build_payload 가 직전 실행 데이터로 폴백한다.
+
+    환경변수
+      IPH_PREV   직전 스냅샷 경로. 있으면 오늘·어제만 새로 받고 5영업일 구간은 승계(증분).
+      IPH_DAYS   새로 받을 영업일 수(기본 5, IPH_PREV 있으면 2)
+    """
+    import os as _os
+
+    from dart_feed import fetch_disclosures as _fetch
+
+    prev_items = None
+    prev_path = _os.environ.get("IPH_PREV")
+    if prev_path:
+        try:
+            with open(prev_path, encoding="utf-8") as f:
+                prev_items = json.load(f).get("disclosures") or []
+        except Exception:  # noqa: BLE001
+            prev_items = None
+    days = int(_os.environ.get("IPH_DAYS") or (2 if prev_items else 5))
+    try:
+        res = _fetch(days=days, max_items=140, interest_only=INTEREST_ONLY,
+                     timeout=8.0, gap=0.4, carry_over=prev_items)
+    except Exception as exc:  # noqa: BLE001  (수집기 자체 예외도 섹션 실패로 격리)
+        return {"items": [], "status": {"status": "failed",
+                                        "error": f"{type(exc).__name__}: {exc}"[:200]}}
+    if not res.get("items"):
+        # 백엔드가 정상 응답했지만 오늘 공시가 없는 경우/전멸 모두 직전 데이터 폴백으로 넘긴다
+        return {"items": [], "status": {**res.get("status", {}), "status": "failed"}}
+    return res
 
 
 # --------------------------------------------------------------------------- #
