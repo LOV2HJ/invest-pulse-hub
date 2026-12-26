@@ -1,7 +1,7 @@
 {
  "schema_version": "1.0.0",
- "generated_at": "2026-12-26T08:39:48+09:00",
- "generated_at_utc": "2026-12-25T23:39:48+00:00",
+ "generated_at": "2026-12-26T16:05:47+09:00",
+ "generated_at_utc": "2026-12-26T07:05:47+00:00",
  "generator": "invest-pulse-hub/scripts/fetch_market_data.py",
  "source_status": {
   "market_summary": {
@@ -94,11 +94,11 @@
      "pages_ok": 5,
      "pages_tried": 5,
      "rows": 400,
-     "seconds": 1.87,
+     "seconds": 2.22,
      "error": null
     }
    ],
-   "elapsed_s": 3.08,
+   "elapsed_s": 3.43,
    "carried_over": 0,
    "days_fetched": 5
   }
@@ -393,7 +393,7 @@
    "change": -3.47,
    "change_pct": -0.26,
    "direction": "down",
-   "as_of": "2026-12-26T06:55:45+09:00",
+   "as_of": "2026-12-26T13:31:18+09:00",
    "market_status": null,
    "unit": "KRW",
    "kind": "fx",
