@@ -1,7 +1,7 @@
 {
  "schema_version": "1.0.0",
- "generated_at": "2026-12-29T16:05:45+09:00",
- "generated_at_utc": "2026-12-29T07:05:45+00:00",
+ "generated_at": "2026-12-30T08:05:21+09:00",
+ "generated_at_utc": "2026-12-29T23:05:21+00:00",
  "generator": "invest-pulse-hub/scripts/fetch_market_data.py",
  "source_status": {
   "market_summary": {
@@ -42,30 +42,30 @@
   },
   "disclosures": {
    "status": "ok",
-   "count": 140,
+   "count": 138,
    "pages_ok": 5,
    "pages_tried": 5,
    "direction_counts": {
-    "positive": 46,
-    "caution": 59,
-    "neutral": 35
+    "positive": 50,
+    "caution": 48,
+    "neutral": 40
    },
    "tag_counts": {
-    "수주": 41,
-    "CB·BW": 24,
-    "최대주주": 17,
-    "리스크": 15,
-    "유상증자": 13,
-    "지분투자": 7,
-    "주요사항": 5,
-    "합병·분할": 4,
-    "배당": 3,
-    "자사주 처분": 2,
-    "감자": 2,
-    "전환가액조정": 2,
-    "자사주 취득": 2,
-    "지분변동": 2,
-    "신주발행": 1
+    "수주": 48,
+    "CB·BW": 21,
+    "최대주주": 18,
+    "유상증자": 11,
+    "지분투자": 9,
+    "리스크": 9,
+    "합병·분할": 7,
+    "자사주 처분": 4,
+    "주요사항": 3,
+    "지분변동": 3,
+    "자사주 취득": 1,
+    "배당": 1,
+    "신주발행": 1,
+    "전환가액조정": 1,
+    "감자": 1
    },
    "source": "금융감독원 DART 최근공시(경유 수집)",
    "backend": "gtproxy",
@@ -93,12 +93,12 @@
      "ok": true,
      "pages_ok": 5,
      "pages_tried": 5,
-     "rows": 400,
-     "seconds": 2.64,
+     "rows": 314,
+     "seconds": 2.55,
      "error": null
     }
    ],
-   "elapsed_s": 3.85,
+   "elapsed_s": 3.76,
    "carried_over": 0,
    "days_fetched": 5
   }
@@ -111,11 +111,11 @@
    "label": "코스피",
    "group": "국내",
    "value": 5238.44,
-   "change": 99.35,
-   "change_pct": 1.93,
-   "direction": "up",
-   "as_of": "2026-12-29T16:05:00+09:00",
-   "market_status": "CLOSE",
+   "change": 0.0,
+   "change_pct": 0.0,
+   "direction": "flat",
+   "as_of": "2026-12-30T08:05:19+09:00",
+   "market_status": "PREOPEN",
    "unit": "pt",
    "source": "네이버금융",
    "spark": [
@@ -157,11 +157,11 @@
    "label": "코스닥",
    "group": "국내",
    "value": 761.8,
-   "change": 24.1,
-   "change_pct": 3.27,
-   "direction": "up",
-   "as_of": "2026-12-29T16:05:00+09:00",
-   "market_status": "CLOSE",
+   "change": 0.0,
+   "change_pct": 0.0,
+   "direction": "flat",
+   "as_of": "2026-12-30T08:05:20+09:00",
+   "market_status": "PREOPEN",
    "unit": "pt",
    "source": "네이버금융",
    "spark": [
@@ -203,11 +203,11 @@
    "label": "코스피200",
    "group": "국내",
    "value": 800.17,
-   "change": 15.22,
-   "change_pct": 1.94,
-   "direction": "up",
-   "as_of": "2026-12-29T16:04:00+09:00",
-   "market_status": "CLOSE",
+   "change": 0.0,
+   "change_pct": 0.0,
+   "direction": "flat",
+   "as_of": "2026-12-30T08:05:20+09:00",
+   "market_status": "PREOPEN",
    "unit": "pt",
    "source": "네이버금융",
    "spark": [
@@ -248,17 +248,16 @@
    "name": "S&P 500",
    "label": "S&P 500",
    "group": "해외",
-   "value": 7418.97,
-   "change": -11.9602,
-   "change_pct": -0.16,
+   "value": 7393.4,
+   "change": -25.5702,
+   "change_pct": -0.34,
    "direction": "down",
-   "as_of": "2026-12-29T06:36:52+09:00",
+   "as_of": "2026-12-30T06:36:57+09:00",
    "market_status": null,
    "unit": "USD",
    "kind": "index",
    "source": "Yahoo Finance",
    "spark": [
-    7561.6699,
     7416.5898,
     7340.5298,
     7323.6299,
@@ -287,7 +286,8 @@
     7318.0698,
     7378.4399,
     7430.9302,
-    7418.9702
+    7418.9702,
+    7393.3999
    ]
   },
   {
@@ -295,17 +295,16 @@
    "name": "NASDAQ Composite",
    "label": "나스닥 종합",
    "group": "해외",
-   "value": 25090.63,
-   "change": -96.5204,
-   "change_pct": -0.38,
+   "value": 24936.332,
+   "change": -154.2989,
+   "change_pct": -0.61,
    "direction": "down",
-   "as_of": "2026-12-29T07:15:59+09:00",
+   "as_of": "2026-12-30T07:15:59+09:00",
    "market_status": null,
    "unit": "USD",
    "kind": "index",
    "source": "Yahoo Finance",
    "spark": [
-    25136.2695,
     24509.7598,
     24328.3809,
     24429.8809,
@@ -334,7 +333,8 @@
     24745.9805,
     25028.9609,
     25187.1504,
-    25090.6309
+    25090.6309,
+    24936.332
    ]
   },
   {
@@ -342,17 +342,16 @@
    "name": "Dow Jones Industrial Average",
    "label": "다우존스",
    "group": "해외",
-   "value": 50481.92,
-   "change": -57.2284,
-   "change_pct": -0.11,
+   "value": 50455.94,
+   "change": -25.9819,
+   "change_pct": -0.05,
    "direction": "down",
-   "as_of": "2026-12-29T06:36:55+09:00",
+   "as_of": "2026-12-30T06:37:02+09:00",
    "market_status": null,
    "unit": "USD",
    "kind": "index",
    "source": "Yahoo Finance",
    "spark": [
-    52347.5508,
     51608.1719,
     50759.4219,
     50198.1719,
@@ -381,7 +380,8 @@
     49781.2305,
     50106.4609,
     50539.1484,
-    50481.9219
+    50481.9219,
+    50455.9414
    ]
   },
   {
@@ -389,11 +389,11 @@
    "name": "USD/KRW",
    "label": "원/달러 환율",
    "group": "해외",
-   "value": 1330.44,
-   "change": -2.81,
-   "change_pct": -0.21,
+   "value": 1331.01,
+   "change": -2.24,
+   "change_pct": -0.17,
    "direction": "down",
-   "as_of": "2026-12-29T16:05:33+09:00",
+   "as_of": "2026-12-30T08:05:19+09:00",
    "market_status": null,
    "unit": "KRW",
    "kind": "fx",
@@ -428,7 +428,7 @@
     1336.33,
     1336.25,
     1333.25,
-    1330.4399
+    1331.01
    ]
   },
   {
@@ -436,17 +436,16 @@
    "name": "CBOE Interest Rate 10 Year T Note",
    "label": "미 10년물 금리",
    "group": "해외",
-   "value": 5.036,
-   "change": 0.008,
-   "change_pct": 0.16,
+   "value": 5.064,
+   "change": 0.028,
+   "change_pct": 0.56,
    "direction": "up",
-   "as_of": "2026-12-29T04:59:53+09:00",
+   "as_of": "2026-12-30T04:59:53+09:00",
    "market_status": null,
    "unit": "%",
    "kind": "rate",
    "source": "Yahoo Finance",
    "spark": [
-    5.154,
     5.121,
     5.103,
     5.066,
@@ -475,7 +474,8 @@
     5.011,
     5.028,
     5.028,
-    5.036
+    5.036,
+    5.064
    ]
   },
   {
@@ -483,11 +483,11 @@
    "name": "Crude Oil Feb 27",
    "label": "WTI 유가",
    "group": "해외",
-   "value": 80.5,
-   "change": 0.61,
-   "change_pct": 0.76,
-   "direction": "up",
-   "as_of": "2026-12-29T15:55:22+09:00",
+   "value": 78.75,
+   "change": -1.14,
+   "change_pct": -1.43,
+   "direction": "down",
+   "as_of": "2026-12-30T06:59:57+09:00",
    "market_status": null,
    "unit": "USD",
    "kind": "commodity",
@@ -522,7 +522,7 @@
     81.29,
     80.93,
     79.89,
-    80.5
+    78.75
    ]
   },
   {
@@ -530,11 +530,11 @@
    "name": "Gold Feb 27",
    "label": "금",
    "group": "해외",
-   "value": 3628.2,
-   "change": 25.0999,
-   "change_pct": 0.7,
-   "direction": "up",
-   "as_of": "2026-12-29T15:55:40+09:00",
+   "value": 3556.2,
+   "change": -46.9001,
+   "change_pct": -1.3,
+   "direction": "down",
+   "as_of": "2026-12-30T06:59:58+09:00",
    "market_status": null,
    "unit": "USD",
    "kind": "commodity",
@@ -569,7 +569,7 @@
     3618.6001,
     3646.7,
     3603.1001,
-    3628.2
+    3556.2
    ]
   }
  ],
@@ -1311,12 +1311,12 @@
    "category": "고배당",
    "currency": "KRW",
    "price": 15890,
-   "change_pct": 0.76,
+   "change_pct": 0.0,
    "nav": 15912.0,
    "return_3m_pct": -8.9765,
-   "yield_ttm_pct": 5.02,
-   "dist_ttm": 797.0,
-   "dist_count_1y": 12,
+   "yield_ttm_pct": 4.7,
+   "dist_ttm": 747.0,
+   "dist_count_1y": 11,
    "dist_frequency": "월배당",
    "last_dist_date": "2026-11-27",
    "last_dist_amount": 70.0,
@@ -1366,12 +1366,12 @@
    "category": "고배당",
    "currency": "KRW",
    "price": 21900,
-   "change_pct": 0.92,
+   "change_pct": 0.0,
    "nav": 21919.0,
    "return_3m_pct": -11.932,
-   "yield_ttm_pct": 5.06,
-   "dist_ttm": 1109.0,
-   "dist_count_1y": 12,
+   "yield_ttm_pct": 4.71,
+   "dist_ttm": 1031.0,
+   "dist_count_1y": 11,
    "dist_frequency": "월배당",
    "last_dist_date": "2026-11-27",
    "last_dist_amount": 103.0,
@@ -1421,12 +1421,12 @@
    "category": "고배당·금융",
    "currency": "KRW",
    "price": 22645,
-   "change_pct": 1.09,
+   "change_pct": 0.0,
    "nav": 22653.0,
    "return_3m_pct": -16.5982,
-   "yield_ttm_pct": 4.82,
-   "dist_ttm": 1092.0,
-   "dist_count_1y": 12,
+   "yield_ttm_pct": 4.5,
+   "dist_ttm": 1020.0,
+   "dist_count_1y": 11,
    "dist_frequency": "월배당",
    "last_dist_date": "2026-11-27",
    "last_dist_amount": 104.0,
@@ -1476,7 +1476,7 @@
    "category": "고배당",
    "currency": "KRW",
    "price": 11525,
-   "change_pct": 0.83,
+   "change_pct": 0.0,
    "nav": 11530.0,
    "return_3m_pct": -10.0504,
    "yield_ttm_pct": 6.25,
@@ -1531,7 +1531,7 @@
    "category": "배당성장",
    "currency": "KRW",
    "price": 14520,
-   "change_pct": 0.62,
+   "change_pct": 0.0,
    "nav": 14581.0,
    "return_3m_pct": -5.096,
    "yield_ttm_pct": 4.94,
@@ -1586,19 +1586,19 @@
    "category": "미국 배당성장",
    "currency": "KRW",
    "price": 14765,
-   "change_pct": -0.14,
+   "change_pct": 0.0,
    "nav": 14763.0,
    "return_3m_pct": 3.3305,
-   "yield_ttm_pct": 2.92,
-   "dist_ttm": 431.0,
-   "dist_count_1y": 12,
+   "yield_ttm_pct": 2.65,
+   "dist_ttm": 391.0,
+   "dist_count_1y": 11,
    "dist_frequency": "월배당",
    "last_dist_date": "2026-11-27",
    "last_dist_amount": 30.0,
    "last_dist_yield_pct": 0.2,
    "fee_pct": 0.01,
    "fee_source": "운용사 공시(2026-11 확인)",
-   "aum_eok_krw": 46547,
+   "aum_eok_krw": 46539,
    "spark": [
     15125.0,
     14860.0,
@@ -1641,7 +1641,7 @@
    "category": "미국 배당성장",
    "currency": "KRW",
    "price": 12740,
-   "change_pct": -0.12,
+   "change_pct": 0.0,
    "nav": 12740.0,
    "return_3m_pct": 3.3951,
    "yield_ttm_pct": 2.92,
@@ -1653,7 +1653,7 @@
    "last_dist_yield_pct": 0.2,
    "fee_pct": 0.0099,
    "fee_source": "운용사 공시(2026-11 확인)",
-   "aum_eok_krw": 6332,
+   "aum_eok_krw": 6319,
    "spark": [
     13010.0,
     12780.0,
@@ -1696,12 +1696,12 @@
    "category": "미국 배당성장",
    "currency": "KRW",
    "price": 13520,
-   "change_pct": -0.22,
+   "change_pct": 0.0,
    "nav": 13517.0,
    "return_3m_pct": 3.2527,
-   "yield_ttm_pct": 2.94,
-   "dist_ttm": 397.0,
-   "dist_count_1y": 12,
+   "yield_ttm_pct": 2.66,
+   "dist_ttm": 360.0,
+   "dist_count_1y": 11,
    "dist_frequency": "월배당",
    "last_dist_date": "2026-11-27",
    "last_dist_amount": 26.0,
@@ -1751,7 +1751,7 @@
    "category": "미국 배당성장",
    "currency": "KRW",
    "price": 15030,
-   "change_pct": -0.07,
+   "change_pct": 0.0,
    "nav": 15018.0,
    "return_3m_pct": 3.2533,
    "yield_ttm_pct": 2.93,
@@ -1806,7 +1806,7 @@
    "category": "커버드콜",
    "currency": "KRW",
    "price": 11385,
-   "change_pct": 0.04,
+   "change_pct": 0.0,
    "nav": 11364.0,
    "return_3m_pct": -5.2858,
    "yield_ttm_pct": 10.3,
@@ -1861,12 +1861,12 @@
    "category": "커버드콜",
    "currency": "KRW",
    "price": 14085,
-   "change_pct": 2.66,
+   "change_pct": 0.0,
    "nav": 14130.0,
    "return_3m_pct": -28.1313,
-   "yield_ttm_pct": 32.79,
-   "dist_ttm": 4618.0,
-   "dist_count_1y": 12,
+   "yield_ttm_pct": 30.87,
+   "dist_ttm": 4348.0,
+   "dist_count_1y": 11,
    "dist_frequency": "월배당",
    "last_dist_date": "2026-11-27",
    "last_dist_amount": 260.0,
@@ -1916,7 +1916,7 @@
    "category": "커버드콜·국내",
    "currency": "KRW",
    "price": 14485,
-   "change_pct": 2.48,
+   "change_pct": 0.0,
    "nav": 14519.0,
    "return_3m_pct": -26.7318,
    "yield_ttm_pct": 23.62,
@@ -1970,11 +1970,11 @@
    "market": "US",
    "category": "미국 고배당 · Large Value",
    "currency": "USD",
-   "price": 34.93,
-   "change_pct": 0.316,
+   "price": 34.97,
+   "change_pct": 0.115,
    "nav": null,
    "return_3m_pct": null,
-   "yield_ttm_pct": 3.03,
+   "yield_ttm_pct": 3.02,
    "dist_ttm": 1.057,
    "dist_count_1y": 4,
    "dist_frequency": "분기배당",
@@ -1985,7 +1985,6 @@
    "fee_source": "Yahoo Finance fundamentals",
    "aum_eok_krw": null,
    "spark": [
-    36.12,
     35.86,
     35.31,
     34.7,
@@ -2014,7 +2013,8 @@
     34.34,
     34.51,
     34.82,
-    34.93
+    34.93,
+    34.97
    ],
    "source": "Yahoo Finance"
   },
@@ -2025,8 +2025,8 @@
    "market": "US",
    "category": "미국 고배당 · Large Value",
    "currency": "USD",
-   "price": 161.5,
-   "change_pct": 0.174,
+   "price": 161.46,
+   "change_pct": -0.025,
    "nav": null,
    "return_3m_pct": null,
    "yield_ttm_pct": 1.69,
@@ -2040,7 +2040,6 @@
    "fee_source": "Yahoo Finance fundamentals",
    "aum_eok_krw": null,
    "spark": [
-    164.92,
     162.96,
     161.18,
     159.79,
@@ -2069,7 +2068,8 @@
     158.7,
     159.98,
     161.22,
-    161.5
+    161.5,
+    161.46
    ],
    "source": "Yahoo Finance"
   },
@@ -2080,22 +2080,21 @@
    "market": "US",
    "category": "미국 고배당 · Large Value",
    "currency": "USD",
-   "price": 30.47,
-   "change_pct": 0.296,
+   "price": 30.58,
+   "change_pct": 0.361,
    "nav": null,
    "return_3m_pct": null,
-   "yield_ttm_pct": 2.99,
+   "yield_ttm_pct": 2.98,
    "dist_ttm": 0.9116,
    "dist_count_1y": 8,
    "dist_frequency": "연 8회",
    "last_dist_date": "2026-12-15",
    "last_dist_amount": 0.139,
-   "last_dist_yield_pct": 0.46,
+   "last_dist_yield_pct": 0.45,
    "fee_pct": 0.08,
    "fee_source": "Yahoo Finance fundamentals",
    "aum_eok_krw": null,
    "spark": [
-    30.98,
     30.9,
     30.57,
     30.15,
@@ -2124,7 +2123,8 @@
     29.97,
     30.11,
     30.38,
-    30.47
+    30.47,
+    30.58
    ],
    "source": "Yahoo Finance"
   },
@@ -2135,11 +2135,11 @@
    "market": "US",
    "category": "미국 고배당 · Mid-Cap Value",
    "currency": "USD",
-   "price": 47.98,
-   "change_pct": 0.23,
+   "price": 47.92,
+   "change_pct": -0.125,
    "nav": null,
    "return_3m_pct": null,
-   "yield_ttm_pct": 4.51,
+   "yield_ttm_pct": 4.52,
    "dist_ttm": 2.166,
    "dist_count_1y": 4,
    "dist_frequency": "분기배당",
@@ -2150,7 +2150,6 @@
    "fee_source": "Yahoo Finance fundamentals",
    "aum_eok_krw": null,
    "spark": [
-    50.0,
     49.82,
     48.99,
     48.88,
@@ -2179,7 +2178,8 @@
     47.05,
     47.3,
     47.87,
-    47.98
+    47.98,
+    47.92
    ],
    "source": "Yahoo Finance"
   },
@@ -2190,8 +2190,8 @@
    "market": "US",
    "category": "배당성장 · Large Value",
    "currency": "USD",
-   "price": 79.52,
-   "change_pct": 0.113,
+   "price": 79.53,
+   "change_pct": 0.013,
    "nav": null,
    "return_3m_pct": null,
    "yield_ttm_pct": 1.98,
@@ -2205,7 +2205,6 @@
    "fee_source": "Yahoo Finance fundamentals",
    "aum_eok_krw": null,
    "spark": [
-    82.05,
     81.38,
     80.31,
     79.58,
@@ -2234,7 +2233,8 @@
     78.27,
     78.8,
     79.43,
-    79.52
+    79.52,
+    79.53
    ],
    "source": "Yahoo Finance"
   },
@@ -2245,8 +2245,8 @@
    "market": "US",
    "category": "배당귀족 · Large Value",
    "currency": "USD",
-   "price": 58.92,
-   "change_pct": 0.153,
+   "price": 58.91,
+   "change_pct": -0.017,
    "nav": null,
    "return_3m_pct": null,
    "yield_ttm_pct": 2.16,
@@ -2260,7 +2260,6 @@
    "fee_source": "Yahoo Finance fundamentals",
    "aum_eok_krw": null,
    "spark": [
-    60.9,
     60.84,
     59.92,
     59.9,
@@ -2289,7 +2288,8 @@
     58.44,
     58.33,
     58.83,
-    58.92
+    58.92,
+    58.91
    ],
    "source": "Yahoo Finance"
   },
@@ -2301,7 +2301,7 @@
    "category": "커버드콜 · Derivative Income",
    "currency": "USD",
    "price": 57.13,
-   "change_pct": 0.123,
+   "change_pct": 0.0,
    "nav": null,
    "return_3m_pct": null,
    "yield_ttm_pct": 8.06,
@@ -2315,7 +2315,6 @@
    "fee_source": "Yahoo Finance fundamentals",
    "aum_eok_krw": null,
    "spark": [
-    57.96,
     57.19,
     56.64,
     56.58,
@@ -2344,6 +2343,7 @@
     56.43,
     56.77,
     57.06,
+    57.13,
     57.13
    ],
    "source": "Yahoo Finance"
@@ -2355,11 +2355,11 @@
    "market": "US",
    "category": "커버드콜 · Derivative Income",
    "currency": "USD",
-   "price": 55.58,
-   "change_pct": 0.018,
+   "price": 55.42,
+   "change_pct": -0.288,
    "nav": null,
    "return_3m_pct": null,
-   "yield_ttm_pct": 12.66,
+   "yield_ttm_pct": 12.7,
    "dist_ttm": 7.037,
    "dist_count_1y": 12,
    "dist_frequency": "월배당",
@@ -2370,7 +2370,6 @@
    "fee_source": "Yahoo Finance fundamentals",
    "aum_eok_krw": null,
    "spark": [
-    56.19,
     54.86,
     54.45,
     54.68,
@@ -2399,7 +2398,8 @@
     54.92,
     55.4,
     55.57,
-    55.58
+    55.58,
+    55.42
    ],
    "source": "Yahoo Finance"
   },
@@ -2410,11 +2410,11 @@
    "market": "US",
    "category": "커버드콜 · Derivative Income",
    "currency": "USD",
-   "price": 17.09,
-   "change_pct": 0.059,
+   "price": 17.05,
+   "change_pct": -0.234,
    "nav": null,
    "return_3m_pct": null,
-   "yield_ttm_pct": 12.42,
+   "yield_ttm_pct": 12.45,
    "dist_ttm": 2.122,
    "dist_count_1y": 12,
    "dist_frequency": "월배당",
@@ -2425,7 +2425,6 @@
    "fee_source": "Yahoo Finance fundamentals",
    "aum_eok_krw": null,
    "spark": [
-    17.72,
     17.25,
     17.13,
     17.2,
@@ -2454,7 +2453,8 @@
     16.89,
     17.02,
     17.08,
-    17.09
+    17.09,
+    17.05
    ],
    "source": "Yahoo Finance"
   },
@@ -2465,11 +2465,11 @@
    "market": "US",
    "category": "커버드콜 · Derivative Income",
    "currency": "USD",
-   "price": 45.45,
-   "change_pct": -0.11,
+   "price": 45.34,
+   "change_pct": -0.242,
    "nav": null,
    "return_3m_pct": null,
-   "yield_ttm_pct": 6.59,
+   "yield_ttm_pct": 6.6,
    "dist_ttm": 2.993,
    "dist_count_1y": 12,
    "dist_frequency": "월배당",
@@ -2480,7 +2480,6 @@
    "fee_source": "Yahoo Finance fundamentals",
    "aum_eok_krw": null,
    "spark": [
-    47.42,
     46.76,
     46.25,
     45.47,
@@ -2509,12 +2508,58 @@
     44.86,
     45.1,
     45.5,
-    45.45
+    45.45,
+    45.34
    ],
    "source": "Yahoo Finance"
   }
  ],
  "disclosures": [
+  {
+   "rcp_no": "20261230800014",
+   "corp": "일성건설",
+   "report": "단일판매ㆍ공급계약체결",
+   "corrected": true,
+   "date": "2026-12-30",
+   "time": "07:48",
+   "market": "유가증권",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230800014",
+   "tags": [
+    "수주"
+   ],
+   "direction": "positive",
+   "sentiment": "호재"
+  },
+  {
+   "rcp_no": "20261230800012",
+   "corp": "HDC",
+   "report": "단일판매ㆍ공급계약체결(자회사의 주요경영사항)",
+   "corrected": true,
+   "date": "2026-12-30",
+   "time": "07:44",
+   "market": "유가증권",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230800012",
+   "tags": [
+    "수주"
+   ],
+   "direction": "positive",
+   "sentiment": "호재"
+  },
+  {
+   "rcp_no": "20261230800002",
+   "corp": "IPARK현대산업개발",
+   "report": "단일판매ㆍ공급계약체결",
+   "corrected": true,
+   "date": "2026-12-30",
+   "time": "07:39",
+   "market": "유가증권",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230800002",
+   "tags": [
+    "수주"
+   ],
+   "direction": "positive",
+   "sentiment": "호재"
+  },
   {
    "rcp_no": "20261228000584",
    "corp": "형지글로벌",
@@ -2529,6 +2574,51 @@
    ],
    "direction": "caution",
    "sentiment": "주의"
+  },
+  {
+   "rcp_no": "20261229901101",
+   "corp": "에이비온",
+   "report": "최대주주변경을수반하는주식담보제공계약해제ㆍ취소등",
+   "corrected": false,
+   "date": "2026-12-29",
+   "time": "18:34",
+   "market": "코스닥",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229901101",
+   "tags": [
+    "최대주주"
+   ],
+   "direction": "neutral",
+   "sentiment": "중립"
+  },
+  {
+   "rcp_no": "20261229801100",
+   "corp": "HDC",
+   "report": "단일판매ㆍ공급계약체결(자회사의 주요경영사항)",
+   "corrected": true,
+   "date": "2026-12-29",
+   "time": "18:24",
+   "market": "유가증권",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229801100",
+   "tags": [
+    "수주"
+   ],
+   "direction": "positive",
+   "sentiment": "호재"
+  },
+  {
+   "rcp_no": "20261229801098",
+   "corp": "IPARK현대산업개발",
+   "report": "단일판매ㆍ공급계약체결",
+   "corrected": true,
+   "date": "2026-12-29",
+   "time": "18:23",
+   "market": "유가증권",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229801098",
+   "tags": [
+    "수주"
+   ],
+   "direction": "positive",
+   "sentiment": "호재"
   },
   {
    "rcp_no": "20261228000578",
@@ -2546,134 +2636,29 @@
    "sentiment": "주의"
   },
   {
-   "rcp_no": "20261229000558",
-   "corp": "한익스프레스",
-   "report": "자기주식처분결과보고서",
+   "rcp_no": "20261229901062",
+   "corp": "성우",
+   "report": "최대주주변경",
    "corrected": false,
    "date": "2026-12-29",
-   "time": "16:04",
-   "market": "유가증권",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229000558",
-   "tags": [
-    "자사주 처분"
-   ],
-   "direction": "caution",
-   "sentiment": "주의"
-  },
-  {
-   "rcp_no": "20261229000557",
-   "corp": "원익디투아이",
-   "report": "특수관계인의유상증자참여",
-   "corrected": true,
-   "date": "2026-12-29",
-   "time": "16:04",
-   "market": "기타",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229000557",
-   "tags": [
-    "유상증자"
-   ],
-   "direction": "caution",
-   "sentiment": "주의"
-  },
-  {
-   "rcp_no": "20261229000555",
-   "corp": "매일유업",
-   "report": "자기주식처분결과보고서",
-   "corrected": true,
-   "date": "2026-12-29",
-   "time": "16:04",
+   "time": "18:05",
    "market": "코스닥",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229000555",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229901062",
    "tags": [
-    "자사주 처분"
+    "최대주주"
    ],
-   "direction": "caution",
-   "sentiment": "주의"
+   "direction": "neutral",
+   "sentiment": "중립"
   },
   {
-   "rcp_no": "20261229000541",
-   "corp": "원익디투아이",
-   "report": "특수관계인에대한전환사채발행의결",
-   "corrected": false,
-   "date": "2026-12-29",
-   "time": "15:59",
-   "market": "기타",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229000541",
-   "tags": [
-    "CB·BW"
-   ],
-   "direction": "caution",
-   "sentiment": "주의"
-  },
-  {
-   "rcp_no": "20261229000519",
-   "corp": "시큐레터",
-   "report": "주요사항보고서(감자결정)",
-   "corrected": false,
-   "date": "2026-12-29",
-   "time": "15:58",
-   "market": "코스닥",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229000519",
-   "tags": [
-    "감자"
-   ],
-   "direction": "caution",
-   "sentiment": "주의"
-  },
-  {
-   "rcp_no": "20261229900634",
-   "corp": "파인엠텍",
-   "report": "전환가액의조정",
-   "corrected": false,
-   "date": "2026-12-29",
-   "time": "15:57",
-   "market": "코스닥",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229900634",
-   "tags": [
-    "전환가액조정"
-   ],
-   "direction": "caution",
-   "sentiment": "주의"
-  },
-  {
-   "rcp_no": "20261229000513",
-   "corp": "HLB글로벌",
-   "report": "주요사항보고서(전환사채권발행결정)",
-   "corrected": false,
-   "date": "2026-12-29",
-   "time": "15:57",
-   "market": "유가증권",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229000513",
-   "tags": [
-    "CB·BW"
-   ],
-   "direction": "caution",
-   "sentiment": "주의"
-  },
-  {
-   "rcp_no": "20261229900588",
-   "corp": "코어라인소프트",
-   "report": "증권발행결과(자율공시) (제3자배정 유상증자)",
-   "corrected": false,
-   "date": "2026-12-29",
-   "time": "15:56",
-   "market": "코스닥",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229900588",
-   "tags": [
-    "유상증자"
-   ],
-   "direction": "caution",
-   "sentiment": "주의"
-  },
-  {
-   "rcp_no": "20261229900508",
-   "corp": "아이에스티이",
+   "rcp_no": "20261229801069",
+   "corp": "계룡건설산업",
    "report": "단일판매ㆍ공급계약체결",
    "corrected": true,
    "date": "2026-12-29",
-   "time": "15:55",
-   "market": "코스닥",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229900508",
+   "time": "18:03",
+   "market": "유가증권",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229801069",
    "tags": [
     "수주"
    ],
@@ -2681,44 +2666,44 @@
    "sentiment": "호재"
   },
   {
-   "rcp_no": "20261229000494",
-   "corp": "iM금융지주",
-   "report": "주요사항보고서(자기주식취득결정)",
+   "rcp_no": "20261229000754",
+   "corp": "아이엘",
+   "report": "주요사항보고서(자기전환사채매도결정)",
    "corrected": false,
    "date": "2026-12-29",
-   "time": "15:51",
-   "market": "유가증권",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229000494",
+   "time": "18:03",
+   "market": "코스닥",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229000754",
    "tags": [
-    "자사주 취득"
+    "CB·BW"
    ],
-   "direction": "positive",
-   "sentiment": "호재"
+   "direction": "caution",
+   "sentiment": "주의"
   },
   {
-   "rcp_no": "20261229900592",
-   "corp": "삼천당제약",
-   "report": "단일판매ㆍ공급계약체결(자율공시)",
+   "rcp_no": "20261229000719",
+   "corp": "엔지켐생명과학",
+   "report": "주요사항보고서(자기주식처분결정)",
    "corrected": true,
    "date": "2026-12-29",
-   "time": "15:47",
+   "time": "18:02",
    "market": "코스닥",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229900592",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229000719",
    "tags": [
-    "수주"
+    "자사주 처분"
    ],
-   "direction": "positive",
-   "sentiment": "호재"
+   "direction": "caution",
+   "sentiment": "주의"
   },
   {
-   "rcp_no": "20261229900593",
-   "corp": "파인디앤씨",
-   "report": "타법인주식및출자증권처분결정",
-   "corrected": false,
+   "rcp_no": "20261229801058",
+   "corp": "유안타증권",
+   "report": "타법인주식및출자증권취득결정",
+   "corrected": true,
    "date": "2026-12-29",
-   "time": "15:42",
-   "market": "코스닥",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229900593",
+   "time": "18:01",
+   "market": "유가증권",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229801058",
    "tags": [
     "지분투자"
    ],
@@ -2726,14 +2711,14 @@
    "sentiment": "중립"
   },
   {
-   "rcp_no": "20261229900577",
-   "corp": "뷰노",
+   "rcp_no": "20261229901065",
+   "corp": "레이저쎌",
    "report": "단일판매ㆍ공급계약체결",
    "corrected": true,
    "date": "2026-12-29",
-   "time": "15:42",
+   "time": "18:00",
    "market": "코스닥",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229900577",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229901065",
    "tags": [
     "수주"
    ],
@@ -2741,29 +2726,14 @@
    "sentiment": "호재"
   },
   {
-   "rcp_no": "20261229800536",
-   "corp": "이수페타시스",
-   "report": "소송등의제기ㆍ신청(자율공시:일정금액미만의청구)",
-   "corrected": false,
-   "date": "2026-12-29",
-   "time": "15:40",
-   "market": "유가증권",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229800536",
-   "tags": [
-    "리스크"
-   ],
-   "direction": "caution",
-   "sentiment": "주의"
-  },
-  {
-   "rcp_no": "20261229900522",
-   "corp": "신원종합개발",
+   "rcp_no": "20261229801048",
+   "corp": "삼부토건",
    "report": "단일판매ㆍ공급계약체결",
    "corrected": true,
    "date": "2026-12-29",
-   "time": "15:36",
-   "market": "코스닥",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229900522",
+   "time": "17:59",
+   "market": "유가증권",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229801048",
    "tags": [
     "수주"
    ],
@@ -2771,44 +2741,29 @@
    "sentiment": "호재"
   },
   {
-   "rcp_no": "20261229800570",
-   "corp": "유가증권시장본부",
-   "report": "불성실공시법인지정",
-   "corrected": false,
+   "rcp_no": "20261229801046",
+   "corp": "동부건설",
+   "report": "단일판매ㆍ공급계약체결",
+   "corrected": true,
    "date": "2026-12-29",
-   "time": "15:36",
+   "time": "17:57",
    "market": "유가증권",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229800570",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229801046",
    "tags": [
-    "리스크"
-   ],
-   "direction": "caution",
-   "sentiment": "주의"
-  },
-  {
-   "rcp_no": "20261229800574",
-   "corp": "신송홀딩스",
-   "report": "현금ㆍ현물배당결정(자회사의 주요경영사항)",
-   "corrected": false,
-   "date": "2026-12-29",
-   "time": "15:35",
-   "market": "유가증권",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229800574",
-   "tags": [
-    "배당"
+    "수주"
    ],
    "direction": "positive",
    "sentiment": "호재"
   },
   {
-   "rcp_no": "20261229000486",
-   "corp": "휴맥스",
-   "report": "합병등종료보고서 (합병)",
+   "rcp_no": "20261229000769",
+   "corp": "비트맥스",
+   "report": "합병등종료보고서 (자산양수도)",
    "corrected": false,
    "date": "2026-12-29",
-   "time": "15:33",
+   "time": "17:54",
    "market": "코스닥",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229000486",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229000769",
    "tags": [
     "합병·분할"
    ],
@@ -2816,29 +2771,299 @@
    "sentiment": "중립"
   },
   {
-   "rcp_no": "20261229900555",
-   "corp": "마이크로디지탈",
-   "report": "횡령ㆍ배임혐의발생",
-   "corrected": true,
+   "rcp_no": "20261229900996",
+   "corp": "엑스플러스",
+   "report": "최대주주변경을수반하는주식담보제공계약체결",
+   "corrected": false,
    "date": "2026-12-29",
-   "time": "15:32",
+   "time": "17:54",
    "market": "코스닥",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229900555",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229900996",
    "tags": [
-    "리스크"
+    "최대주주"
+   ],
+   "direction": "neutral",
+   "sentiment": "중립"
+  },
+  {
+   "rcp_no": "20261229901064",
+   "corp": "이화공영",
+   "report": "증권발행결과(자율공시) (제3자배정 유상증자)",
+   "corrected": false,
+   "date": "2026-12-29",
+   "time": "17:54",
+   "market": "코스닥",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229901064",
+   "tags": [
+    "유상증자"
    ],
    "direction": "caution",
    "sentiment": "주의"
   },
   {
-   "rcp_no": "20261229000474",
-   "corp": "제테마",
+   "rcp_no": "20261229801056",
+   "corp": "CJ",
+   "report": "주요사항보고서(자기주식처분결정)(자회사의 주요경영사항)",
+   "corrected": true,
+   "date": "2026-12-29",
+   "time": "17:53",
+   "market": "유가증권",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229801056",
+   "tags": [
+    "자사주 처분"
+   ],
+   "direction": "caution",
+   "sentiment": "주의"
+  },
+  {
+   "rcp_no": "20261229901018",
+   "corp": "시노펙스",
+   "report": "최대주주변경을수반하는주식담보제공계약해제ㆍ취소등",
+   "corrected": false,
+   "date": "2026-12-29",
+   "time": "17:51",
+   "market": "코스닥",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229901018",
+   "tags": [
+    "최대주주"
+   ],
+   "direction": "neutral",
+   "sentiment": "중립"
+  },
+  {
+   "rcp_no": "20261229801066",
+   "corp": "삼익악기",
+   "report": "최대주주등소유주식변동신고서",
+   "corrected": false,
+   "date": "2026-12-29",
+   "time": "17:51",
+   "market": "유가증권",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229801066",
+   "tags": [
+    "최대주주"
+   ],
+   "direction": "neutral",
+   "sentiment": "중립"
+  },
+  {
+   "rcp_no": "20261229000762",
+   "corp": "피스피스스튜디오",
+   "report": "합병등종료보고서 (합병)",
+   "corrected": false,
+   "date": "2026-12-29",
+   "time": "17:47",
+   "market": "코스닥",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229000762",
+   "tags": [
+    "합병·분할"
+   ],
+   "direction": "neutral",
+   "sentiment": "중립"
+  },
+  {
+   "rcp_no": "20261229000744",
+   "corp": "CJ ENM",
+   "report": "주요사항보고서(자기주식처분결정)",
+   "corrected": true,
+   "date": "2026-12-29",
+   "time": "17:46",
+   "market": "코스닥",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229000744",
+   "tags": [
+    "자사주 처분"
+   ],
+   "direction": "caution",
+   "sentiment": "주의"
+  },
+  {
+   "rcp_no": "20261229000746",
+   "corp": "에코글로우",
+   "report": "주요사항보고서(유형자산양수결정)",
+   "corrected": false,
+   "date": "2026-12-29",
+   "time": "17:46",
+   "market": "코스닥",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229000746",
+   "tags": [
+    "주요사항"
+   ],
+   "direction": "neutral",
+   "sentiment": "중립"
+  },
+  {
+   "rcp_no": "20261229801050",
+   "corp": "신송홀딩스",
+   "report": "회사합병결정(종속회사의주요경영사항)",
+   "corrected": true,
+   "date": "2026-12-29",
+   "time": "17:44",
+   "market": "유가증권",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229801050",
+   "tags": [
+    "합병·분할"
+   ],
+   "direction": "neutral",
+   "sentiment": "중립"
+  },
+  {
+   "rcp_no": "20261229901043",
+   "corp": "대아티아이",
+   "report": "단일판매ㆍ공급계약체결",
+   "corrected": true,
+   "date": "2026-12-29",
+   "time": "17:44",
+   "market": "코스닥",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229901043",
+   "tags": [
+    "수주"
+   ],
+   "direction": "positive",
+   "sentiment": "호재"
+  },
+  {
+   "rcp_no": "20261229900994",
+   "corp": "예스티",
+   "report": "단일판매ㆍ공급계약체결",
+   "corrected": true,
+   "date": "2026-12-29",
+   "time": "17:43",
+   "market": "코스닥",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229900994",
+   "tags": [
+    "수주"
+   ],
+   "direction": "positive",
+   "sentiment": "호재"
+  },
+  {
+   "rcp_no": "20261229801039",
+   "corp": "삼성에스디에스",
+   "report": "단일판매ㆍ공급계약체결",
+   "corrected": false,
+   "date": "2026-12-29",
+   "time": "17:42",
+   "market": "유가증권",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229801039",
+   "tags": [
+    "수주"
+   ],
+   "direction": "positive",
+   "sentiment": "호재"
+  },
+  {
+   "rcp_no": "20261229801002",
+   "corp": "한신공영",
+   "report": "단일판매ㆍ공급계약체결",
+   "corrected": true,
+   "date": "2026-12-29",
+   "time": "17:41",
+   "market": "유가증권",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229801002",
+   "tags": [
+    "수주"
+   ],
+   "direction": "positive",
+   "sentiment": "호재"
+  },
+  {
+   "rcp_no": "20261229901012",
+   "corp": "레이저쎌",
+   "report": "단일판매ㆍ공급계약체결",
+   "corrected": true,
+   "date": "2026-12-29",
+   "time": "17:38",
+   "market": "코스닥",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229901012",
+   "tags": [
+    "수주"
+   ],
+   "direction": "positive",
+   "sentiment": "호재"
+  },
+  {
+   "rcp_no": "20261229000726",
+   "corp": "보로노이",
+   "report": "주요사항보고서(자기주식처분결정)",
+   "corrected": true,
+   "date": "2026-12-29",
+   "time": "17:36",
+   "market": "코스닥",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229000726",
+   "tags": [
+    "자사주 처분"
+   ],
+   "direction": "caution",
+   "sentiment": "주의"
+  },
+  {
+   "rcp_no": "20261229801006",
+   "corp": "HJ중공업",
+   "report": "단일판매ㆍ공급계약체결",
+   "corrected": false,
+   "date": "2026-12-29",
+   "time": "17:34",
+   "market": "유가증권",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229801006",
+   "tags": [
+    "수주"
+   ],
+   "direction": "positive",
+   "sentiment": "호재"
+  },
+  {
+   "rcp_no": "20261229800962",
+   "corp": "계룡건설산업",
+   "report": "단일판매ㆍ공급계약체결",
+   "corrected": true,
+   "date": "2026-12-29",
+   "time": "17:33",
+   "market": "유가증권",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229800962",
+   "tags": [
+    "수주"
+   ],
+   "direction": "positive",
+   "sentiment": "호재"
+  },
+  {
+   "rcp_no": "20261229800939",
+   "corp": "프리티",
+   "report": "타법인주식및출자증권취득결정",
+   "corrected": false,
+   "date": "2026-12-29",
+   "time": "17:30",
+   "market": "유가증권",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229800939",
+   "tags": [
+    "지분투자"
+   ],
+   "direction": "neutral",
+   "sentiment": "중립"
+  },
+  {
+   "rcp_no": "20261229801014",
+   "corp": "HS효성첨단소재",
+   "report": "최대주주등소유주식변동신고서",
+   "corrected": false,
+   "date": "2026-12-29",
+   "time": "17:28",
+   "market": "유가증권",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229801014",
+   "tags": [
+    "최대주주"
+   ],
+   "direction": "neutral",
+   "sentiment": "중립"
+  },
+  {
+   "rcp_no": "20261229000725",
+   "corp": "엑스페릭스",
    "report": "주요사항보고서(자기전환사채만기전취득결정)",
    "corrected": false,
    "date": "2026-12-29",
-   "time": "15:31",
+   "time": "17:27",
    "market": "코스닥",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229000474",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229000725",
    "tags": [
     "CB·BW"
    ],
@@ -2846,14 +3071,119 @@
    "sentiment": "주의"
   },
   {
-   "rcp_no": "20261229900460",
-   "corp": "엘티씨",
-   "report": "최대주주변경을수반하는주식양수도계약체결",
+   "rcp_no": "20261229901003",
+   "corp": "피에스케이",
+   "report": "단일판매ㆍ공급계약체결",
    "corrected": false,
    "date": "2026-12-29",
-   "time": "15:24",
+   "time": "17:27",
    "market": "코스닥",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229900460",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229901003",
+   "tags": [
+    "수주"
+   ],
+   "direction": "positive",
+   "sentiment": "호재"
+  },
+  {
+   "rcp_no": "20261229900980",
+   "corp": "알파칩스",
+   "report": "단일판매ㆍ공급계약체결",
+   "corrected": true,
+   "date": "2026-12-29",
+   "time": "17:26",
+   "market": "코스닥",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229900980",
+   "tags": [
+    "수주"
+   ],
+   "direction": "positive",
+   "sentiment": "호재"
+  },
+  {
+   "rcp_no": "20261229801005",
+   "corp": "신송홀딩스",
+   "report": "회사합병결정(종속회사의주요경영사항)",
+   "corrected": true,
+   "date": "2026-12-29",
+   "time": "17:26",
+   "market": "유가증권",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229801005",
+   "tags": [
+    "합병·분할"
+   ],
+   "direction": "neutral",
+   "sentiment": "중립"
+  },
+  {
+   "rcp_no": "20261229900975",
+   "corp": "비투엔",
+   "report": "전환사채(해외전환사채포함)발행후만기전사채취득 (제3회차)",
+   "corrected": false,
+   "date": "2026-12-29",
+   "time": "17:25",
+   "market": "코스닥",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229900975",
+   "tags": [
+    "CB·BW"
+   ],
+   "direction": "caution",
+   "sentiment": "주의"
+  },
+  {
+   "rcp_no": "20261229800983",
+   "corp": "삼호개발",
+   "report": "단일판매ㆍ공급계약체결",
+   "corrected": true,
+   "date": "2026-12-29",
+   "time": "17:23",
+   "market": "유가증권",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229800983",
+   "tags": [
+    "수주"
+   ],
+   "direction": "positive",
+   "sentiment": "호재"
+  },
+  {
+   "rcp_no": "20261229000723",
+   "corp": "카이로스",
+   "report": "의결권대리행사권유참고서류",
+   "corrected": false,
+   "date": "2026-12-29",
+   "time": "17:20",
+   "market": "코스닥",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229000723",
+   "tags": [
+    "지분변동"
+   ],
+   "direction": "neutral",
+   "sentiment": "중립"
+  },
+  {
+   "rcp_no": "20261229900881",
+   "corp": "엔켐",
+   "report": "타법인주식및출자증권취득결정",
+   "corrected": true,
+   "date": "2026-12-29",
+   "time": "17:18",
+   "market": "코스닥",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229900881",
+   "tags": [
+    "지분투자"
+   ],
+   "direction": "neutral",
+   "sentiment": "중립"
+  },
+  {
+   "rcp_no": "20261229800978",
+   "corp": "신흥",
+   "report": "최대주주등소유주식변동신고서",
+   "corrected": false,
+   "date": "2026-12-29",
+   "time": "17:17",
+   "market": "유가증권",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229800978",
    "tags": [
     "최대주주"
    ],
@@ -2861,29 +3191,59 @@
    "sentiment": "중립"
   },
   {
-   "rcp_no": "20261229600502",
-   "corp": "미래엔에듀파트너",
-   "report": "최대주주변경",
-   "corrected": false,
+   "rcp_no": "20261229000700",
+   "corp": "테라사이언스",
+   "report": "주요사항보고서(유상증자결정)",
+   "corrected": true,
    "date": "2026-12-29",
-   "time": "15:22",
-   "market": "코넥스",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229600502",
+   "time": "17:17",
+   "market": "코스닥",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229000700",
    "tags": [
-    "최대주주"
+    "유상증자"
    ],
-   "direction": "neutral",
-   "sentiment": "중립"
+   "direction": "caution",
+   "sentiment": "주의"
   },
   {
-   "rcp_no": "20261229900484",
-   "corp": "센서뷰",
-   "report": "단일판매ㆍ공급계약체결(자율공시)",
+   "rcp_no": "20261229000687",
+   "corp": "텔콘RF제약",
+   "report": "주요사항보고서(자기전환사채만기전취득결정)",
    "corrected": false,
    "date": "2026-12-29",
-   "time": "15:20",
+   "time": "17:14",
    "market": "코스닥",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229900484",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229000687",
+   "tags": [
+    "CB·BW"
+   ],
+   "direction": "caution",
+   "sentiment": "주의"
+  },
+  {
+   "rcp_no": "20261229800904",
+   "corp": "계룡건설산업",
+   "report": "단일판매ㆍ공급계약체결",
+   "corrected": true,
+   "date": "2026-12-29",
+   "time": "17:11",
+   "market": "유가증권",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229800904",
+   "tags": [
+    "수주"
+   ],
+   "direction": "positive",
+   "sentiment": "호재"
+  },
+  {
+   "rcp_no": "20261229800923",
+   "corp": "대우건설",
+   "report": "단일판매ㆍ공급계약체결",
+   "corrected": true,
+   "date": "2026-12-29",
+   "time": "17:04",
+   "market": "유가증권",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229800923",
    "tags": [
     "수주"
    ],
@@ -3549,21 +3909,6 @@
    ],
    "direction": "neutral",
    "sentiment": "중립"
-  },
-  {
-   "rcp_no": "20261223000794",
-   "corp": "이엠앤아이",
-   "report": "주요사항보고서(유상증자결정)",
-   "corrected": false,
-   "date": "2026-12-24",
-   "time": "18:20",
-   "market": "코스닥",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223000794",
-   "tags": [
-    "유상증자"
-   ],
-   "direction": "caution",
-   "sentiment": "주의"
   },
   {
    "rcp_no": "20261224600950",
@@ -4239,389 +4584,14 @@
    ],
    "direction": "neutral",
    "sentiment": "중립"
-  },
-  {
-   "rcp_no": "20261223900905",
-   "corp": "코스닥시장본부",
-   "report": "기타시장안내(최대주주의의무보유관련) (최대주주의 의무보유 대상 확인 관련)",
-   "corrected": false,
-   "date": "2026-12-23",
-   "time": "18:38",
-   "market": "코스닥",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223900905",
-   "tags": [
-    "최대주주"
-   ],
-   "direction": "neutral",
-   "sentiment": "중립"
-  },
-  {
-   "rcp_no": "20261223900904",
-   "corp": "아이티엠반도체",
-   "report": "최대주주변경",
-   "corrected": false,
-   "date": "2026-12-23",
-   "time": "18:37",
-   "market": "코스닥",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223900904",
-   "tags": [
-    "최대주주"
-   ],
-   "direction": "neutral",
-   "sentiment": "중립"
-  },
-  {
-   "rcp_no": "20261223800898",
-   "corp": "남양유업",
-   "report": "횡령ㆍ배임사실확인",
-   "corrected": false,
-   "date": "2026-12-23",
-   "time": "18:14",
-   "market": "유가증권",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223800898",
-   "tags": [
-    "리스크"
-   ],
-   "direction": "caution",
-   "sentiment": "주의"
-  },
-  {
-   "rcp_no": "20261223900894",
-   "corp": "퓨런티어",
-   "report": "단일판매ㆍ공급계약체결",
-   "corrected": false,
-   "date": "2026-12-23",
-   "time": "18:08",
-   "market": "코스닥",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223900894",
-   "tags": [
-    "수주"
-   ],
-   "direction": "positive",
-   "sentiment": "호재"
-  },
-  {
-   "rcp_no": "20261223900893",
-   "corp": "인터로조",
-   "report": "현금ㆍ현물배당결정",
-   "corrected": false,
-   "date": "2026-12-23",
-   "time": "18:07",
-   "market": "코스닥",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223900893",
-   "tags": [
-    "배당"
-   ],
-   "direction": "positive",
-   "sentiment": "호재"
-  },
-  {
-   "rcp_no": "20261223800897",
-   "corp": "현대건설",
-   "report": "단일판매ㆍ공급계약체결",
-   "corrected": true,
-   "date": "2026-12-23",
-   "time": "18:06",
-   "market": "유가증권",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223800897",
-   "tags": [
-    "수주"
-   ],
-   "direction": "positive",
-   "sentiment": "호재"
-  },
-  {
-   "rcp_no": "20261223000774",
-   "corp": "육일씨엔에쓰",
-   "report": "주요사항보고서(전환사채권발행결정)",
-   "corrected": true,
-   "date": "2026-12-23",
-   "time": "18:02",
-   "market": "코스닥",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223000774",
-   "tags": [
-    "CB·BW"
-   ],
-   "direction": "caution",
-   "sentiment": "주의"
-  },
-  {
-   "rcp_no": "20261223800890",
-   "corp": "DL",
-   "report": "단일판매ㆍ공급계약체결(자회사의 주요경영사항)",
-   "corrected": true,
-   "date": "2026-12-23",
-   "time": "17:58",
-   "market": "유가증권",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223800890",
-   "tags": [
-    "수주"
-   ],
-   "direction": "positive",
-   "sentiment": "호재"
-  },
-  {
-   "rcp_no": "20261223000782",
-   "corp": "아이티엠반도체",
-   "report": "주요사항보고서(전환사채권발행결정)",
-   "corrected": true,
-   "date": "2026-12-23",
-   "time": "17:57",
-   "market": "코스닥",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223000782",
-   "tags": [
-    "CB·BW"
-   ],
-   "direction": "caution",
-   "sentiment": "주의"
-  },
-  {
-   "rcp_no": "20261223000780",
-   "corp": "아이티엠반도체",
-   "report": "주요사항보고서(전환사채권발행결정)",
-   "corrected": true,
-   "date": "2026-12-23",
-   "time": "17:57",
-   "market": "코스닥",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223000780",
-   "tags": [
-    "CB·BW"
-   ],
-   "direction": "caution",
-   "sentiment": "주의"
-  },
-  {
-   "rcp_no": "20261223000766",
-   "corp": "타임X AI",
-   "report": "주요사항보고서(전환사채권발행결정)",
-   "corrected": false,
-   "date": "2026-12-23",
-   "time": "17:56",
-   "market": "코스닥",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223000766",
-   "tags": [
-    "CB·BW"
-   ],
-   "direction": "caution",
-   "sentiment": "주의"
-  },
-  {
-   "rcp_no": "20261223900849",
-   "corp": "코스닥시장본부",
-   "report": "기타시장안내 (주권 상장폐지 우려 예고)",
-   "corrected": false,
-   "date": "2026-12-23",
-   "time": "17:55",
-   "market": "코스닥",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223900849",
-   "tags": [
-    "리스크"
-   ],
-   "direction": "caution",
-   "sentiment": "주의"
-  },
-  {
-   "rcp_no": "20261223800872",
-   "corp": "DL이앤씨",
-   "report": "단일판매ㆍ공급계약체결",
-   "corrected": true,
-   "date": "2026-12-23",
-   "time": "17:52",
-   "market": "유가증권",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223800872",
-   "tags": [
-    "수주"
-   ],
-   "direction": "positive",
-   "sentiment": "호재"
-  },
-  {
-   "rcp_no": "20261223000786",
-   "corp": "아이티엠반도체",
-   "report": "주요사항보고서(자본으로인정되는채무증권발행결정)",
-   "corrected": true,
-   "date": "2026-12-23",
-   "time": "17:50",
-   "market": "코스닥",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223000786",
-   "tags": [
-    "주요사항"
-   ],
-   "direction": "neutral",
-   "sentiment": "중립"
-  },
-  {
-   "rcp_no": "20261223000785",
-   "corp": "아이티엠반도체",
-   "report": "주요사항보고서(자본으로인정되는채무증권발행결정)",
-   "corrected": true,
-   "date": "2026-12-23",
-   "time": "17:50",
-   "market": "코스닥",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223000785",
-   "tags": [
-    "주요사항"
-   ],
-   "direction": "neutral",
-   "sentiment": "중립"
-  },
-  {
-   "rcp_no": "20261223000777",
-   "corp": "중앙일보",
-   "report": "주요사항보고서(유상증자결정)",
-   "corrected": true,
-   "date": "2026-12-23",
-   "time": "17:47",
-   "market": "기타",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223000777",
-   "tags": [
-    "유상증자"
-   ],
-   "direction": "caution",
-   "sentiment": "주의"
-  },
-  {
-   "rcp_no": "20261223800844",
-   "corp": "동부건설",
-   "report": "단일판매ㆍ공급계약해지",
-   "corrected": false,
-   "date": "2026-12-23",
-   "time": "17:46",
-   "market": "유가증권",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223800844",
-   "tags": [
-    "수주"
-   ],
-   "direction": "positive",
-   "sentiment": "호재"
-  },
-  {
-   "rcp_no": "20261223900810",
-   "corp": "원일티엔아이",
-   "report": "단일판매ㆍ공급계약체결",
-   "corrected": true,
-   "date": "2026-12-23",
-   "time": "17:38",
-   "market": "코스닥",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223900810",
-   "tags": [
-    "수주"
-   ],
-   "direction": "positive",
-   "sentiment": "호재"
-  },
-  {
-   "rcp_no": "20261223900764",
-   "corp": "풍원정밀",
-   "report": "최대주주변경을수반하는주식담보제공계약체결",
-   "corrected": false,
-   "date": "2026-12-23",
-   "time": "17:37",
-   "market": "코스닥",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223900764",
-   "tags": [
-    "최대주주"
-   ],
-   "direction": "neutral",
-   "sentiment": "중립"
-  },
-  {
-   "rcp_no": "20261223000770",
-   "corp": "타임X AI",
-   "report": "주요사항보고서(자본으로인정되는채무증권발행결정)",
-   "corrected": false,
-   "date": "2026-12-23",
-   "time": "17:37",
-   "market": "코스닥",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223000770",
-   "tags": [
-    "주요사항"
-   ],
-   "direction": "neutral",
-   "sentiment": "중립"
-  },
-  {
-   "rcp_no": "20261223900838",
-   "corp": "코스닥시장본부",
-   "report": "불성실공시법인지정예고 (공시변경)",
-   "corrected": false,
-   "date": "2026-12-23",
-   "time": "17:32",
-   "market": "코스닥",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223900838",
-   "tags": [
-    "리스크"
-   ],
-   "direction": "caution",
-   "sentiment": "주의"
-  },
-  {
-   "rcp_no": "20261223800827",
-   "corp": "HJ중공업",
-   "report": "단일판매ㆍ공급계약체결",
-   "corrected": true,
-   "date": "2026-12-23",
-   "time": "17:31",
-   "market": "유가증권",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223800827",
-   "tags": [
-    "수주"
-   ],
-   "direction": "positive",
-   "sentiment": "호재"
-  },
-  {
-   "rcp_no": "20261223800845",
-   "corp": "이수스페셜티케미컬",
-   "report": "최대주주등소유주식변동신고서",
-   "corrected": false,
-   "date": "2026-12-23",
-   "time": "17:30",
-   "market": "유가증권",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223800845",
-   "tags": [
-    "최대주주"
-   ],
-   "direction": "neutral",
-   "sentiment": "중립"
-  },
-  {
-   "rcp_no": "20261223900808",
-   "corp": "우양에이치씨",
-   "report": "단일판매ㆍ공급계약체결",
-   "corrected": true,
-   "date": "2026-12-23",
-   "time": "17:30",
-   "market": "코스닥",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223900808",
-   "tags": [
-    "수주"
-   ],
-   "direction": "positive",
-   "sentiment": "호재"
-  },
-  {
-   "rcp_no": "20261223900813",
-   "corp": "싸이버원",
-   "report": "단일판매ㆍ공급계약체결",
-   "corrected": true,
-   "date": "2026-12-23",
-   "time": "17:30",
-   "market": "코스닥",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223900813",
-   "tags": [
-    "수주"
-   ],
-   "direction": "positive",
-   "sentiment": "호재"
   }
  ],
  "stats": {
   "ipo_upcoming": 9,
   "etf_count": 22,
-  "disclosure_count": 140,
+  "disclosure_count": 138,
   "section_count": 4,
-  "total_items": 202,
+  "total_items": 200,
   "all_ok": true
  }
 }
