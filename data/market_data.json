@@ -1,7 +1,7 @@
 {
  "schema_version": "1.0.0",
- "generated_at": "2027-01-01T08:09:27+09:00",
- "generated_at_utc": "2026-12-31T23:09:27+00:00",
+ "generated_at": "2027-01-01T16:09:20+09:00",
+ "generated_at_utc": "2027-01-01T07:09:20+00:00",
  "generator": "invest-pulse-hub/scripts/fetch_market_data.py",
  "source_status": {
   "market_summary": {
@@ -91,11 +91,11 @@
      "pages_ok": 5,
      "pages_tried": 5,
      "rows": 400,
-     "seconds": 1.71,
+     "seconds": 2.4,
      "error": null
     }
    ],
-   "elapsed_s": 2.92,
+   "elapsed_s": 3.61,
    "carried_over": 0,
    "days_fetched": 5
   }
@@ -331,7 +331,7 @@
     25090.6309,
     24936.3301,
     24729.8203,
-    24493.168
+    24493.1699
    ]
   },
   {
@@ -386,17 +386,16 @@
    "name": "USD/KRW",
    "label": "원/달러 환율",
    "group": "해외",
-   "value": 1330.31,
-   "change": -0.24,
-   "change_pct": -0.02,
+   "value": 1326.8,
+   "change": -6.81,
+   "change_pct": -0.51,
    "direction": "down",
-   "as_of": "2027-01-01T08:01:08+09:00",
+   "as_of": "2027-01-01T15:57:51+09:00",
    "market_status": null,
    "unit": "KRW",
    "kind": "fx",
    "source": "Yahoo Finance",
    "spark": [
-    1330.4,
     1334.79,
     1344.3101,
     1341.02,
@@ -425,7 +424,8 @@
     1333.25,
     1337.14,
     1330.55,
-    1330.3101
+    1333.61,
+    1326.8
    ]
   },
   {
@@ -519,7 +519,7 @@
     79.89,
     78.93,
     76.36,
-    80.64
+    80.87
    ]
   },
   {
@@ -566,7 +566,7 @@
     3603.1001,
     3564.2,
     3533.6001,
-    3588.8999
+    3596.7
    ]
   }
  ],
@@ -2301,13 +2301,13 @@
    "change_pct": -0.6616,
    "nav": null,
    "return_3m_pct": null,
-   "yield_ttm_pct": 7.47,
-   "dist_ttm": 4.175,
-   "dist_count_1y": 11,
+   "yield_ttm_pct": 8.31,
+   "dist_ttm": 4.643,
+   "dist_count_1y": 12,
    "dist_frequency": "월배당",
-   "last_dist_date": "2026-12-01",
-   "last_dist_amount": 0.409,
-   "last_dist_yield_pct": 0.73,
+   "last_dist_date": "2026-12-31",
+   "last_dist_amount": 0.468,
+   "last_dist_yield_pct": 0.84,
    "fee_pct": 0.35,
    "fee_source": "Yahoo Finance fundamentals",
    "aum_eok_krw": null,
@@ -2356,13 +2356,13 @@
    "change_pct": -0.7045,
    "nav": null,
    "return_3m_pct": null,
-   "yield_ttm_pct": 11.96,
-   "dist_ttm": 6.461,
-   "dist_count_1y": 11,
+   "yield_ttm_pct": 13.3,
+   "dist_ttm": 7.188,
+   "dist_count_1y": 12,
    "dist_frequency": "월배당",
-   "last_dist_date": "2026-12-01",
-   "last_dist_amount": 0.64,
-   "last_dist_yield_pct": 1.18,
+   "last_dist_date": "2026-12-31",
+   "last_dist_amount": 0.727,
+   "last_dist_yield_pct": 1.35,
    "fee_pct": 0.35,
    "fee_source": "Yahoo Finance fundamentals",
    "aum_eok_krw": null,
